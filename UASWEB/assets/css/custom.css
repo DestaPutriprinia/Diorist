@@ -1,0 +1,51 @@
+/* Ganti warna hijau menjadi Biru Langit */
+.bg-success {
+    background-color: #0578a5 !important;
+}
+
+.btn-success {
+    background-color: #87CEEB !important;
+    border-color: #87CEEB !important;
+    color: #000000 !important;
+}
+
+.btn-success:hover {
+    background-color: #6BB5D6 !important;
+    border-color: #6BB5D6 !important;
+    color: #000000 !important;
+}
+
+.text-success {
+    color: #058ec4 !important;
+}
+
+.btn-outline-success {
+    border-color: #87CEEB !important;
+    color: #87CEEB !important;
+}
+
+.btn-outline-success:hover {
+    background-color: #87CEEB !important;
+    color: #000000 !important;
+}
+
+.border-success {
+    border-color: #87CEEB !important;
+}
+
+.services-icon-wap {
+    transition: 0.3s;
+}
+
+.services-icon-wap:hover {
+    background: #8fa5ff !important;
+    transform: translateY(-5px);
+}
+
+.services-icon-wap:hover .h1.text-success {
+    color: white !important;
+}
+
+.services-icon-wap:hover .text-success {
+    color: white !important;
+}
